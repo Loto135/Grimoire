@@ -1,0 +1,90 @@
+{
+  "format": 1,
+  "restore": {
+    "C:\\Users\\Loto\\Documents\\Codex\\2026-08-20\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\Grimoire-GitHub\\Grimoire.csproj": {}
+  },
+  "projects": {
+    "C:\\Users\\Loto\\Documents\\Codex\\2026-08-20\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\Grimoire-GitHub\\Grimoire.csproj": {
+      "version": "2.19.2",
+      "restore": {
+        "projectUniqueName": "C:\\Users\\Loto\\Documents\\Codex\\2026-08-20\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\Grimoire-GitHub\\Grimoire.csproj",
+        "projectName": "Grimoire",
+        "projectPath": "C:\\Users\\Loto\\Documents\\Codex\\2026-08-20\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\Grimoire-GitHub\\Grimoire.csproj",
+        "packagesPath": "C:\\Users\\Loto\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\Loto\\Documents\\Codex\\2026-08-20\\referenced-chatgpt-conversation-this-is-an-2\\outputs\\Grimoire-GitHub\\obj\\",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "C:\\Users\\Loto\\AppData\\Roaming\\NuGet\\NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        },
+        "restoreAuditProperties": {
+          "enableAudit": "false",
+          "auditLevel": "low",
+          "auditMode": "direct"
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "dependencies": {
+            "BepInEx.Unity.IL2CPP": {
+              "target": "Package",
+              "version": "[6.0.0-be.733, )"
+            },
+            "VampireReferenceAssemblies": {
+              "target": "Package",
+              "version": "[1.1.12-r99041-b2, )"
+            }
+          },
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "downloadDependencies": [
+            {
+              "name": "Microsoft.AspNetCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.NETCore.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            },
+            {
+              "name": "Microsoft.WindowsDesktop.App.Ref",
+              "version": "[6.0.36, 6.0.36]"
+            }
+          ],
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\8.0.424\\RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}

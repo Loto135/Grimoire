@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<Project ToolsVersion="14.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ImportGroup Condition=" '$(ExcludeRestorePackageImports)' != 'true' ">
+    <Import Project="$(NuGetPackageRoot)vampirereferenceassemblies\1.1.12-r99041-b2\buildTransitive\VampireReferenceAssemblies.targets" Condition="Exists('$(NuGetPackageRoot)vampirereferenceassemblies\1.1.12-r99041-b2\buildTransitive\VampireReferenceAssemblies.targets')" />
+  </ImportGroup>
+</Project>

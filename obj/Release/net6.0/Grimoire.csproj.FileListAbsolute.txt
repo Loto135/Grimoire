@@ -1,0 +1,12 @@
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\bin\Release\net6.0\Grimoire.deps.json
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\bin\Release\net6.0\Grimoire.dll
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\bin\Release\net6.0\Grimoire.pdb
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.csproj.AssemblyReference.cache
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.AssemblyInfoInputs.cache
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.AssemblyInfo.cs
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.csproj.CoreCompileInputs.cache
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.dll
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\refint\Grimoire.dll
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\Grimoire.pdb
+C:\Users\Loto\Documents\Codex\2026-08-20\referenced-chatgpt-conversation-this-is-an-2\outputs\Grimoire-GitHub\obj\Release\net6.0\ref\Grimoire.dll

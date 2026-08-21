@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>Grimoire</AssemblyName>
+    <RootNamespace>Grimoire</RootNamespace>
+    <Version>2.19.2</Version>
+    <NuGetAudit>false</NuGetAudit>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.733" />
+    <PackageReference Include="VampireReferenceAssemblies" Version="1.1.12-r99041-b2" />
+  </ItemGroup>
+</Project>
